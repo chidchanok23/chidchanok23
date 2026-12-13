@@ -14,56 +14,77 @@ I'm a Computer Science student interested in software development, application d
 
 ## Technical Skills & Tools
 
-**Languages**
-- Python
-- Java
-- GDScript
+**Programming Languages** - Python, Java, C, JavaScript
 
-**Frameworks & Libraries**
-- Tkinter
-- Spring Boot
+**Web Technologies** - HTML, CSS, Tailwind CSS
 
-**Tools**
-- Git
-- GitHub
-- Maven
+**Frameworks & Libraries** - Spring Boot, Spring Data JPA, Tkinter,
+Pyperclip
+
+**Databases & Backend Services** - PostgreSQL, Supabase
+
+**Development Tools** - Git, GitHub, Maven, VS Code, Android Studio
 
 ## Selected Projects
 
-### Clipboard Manager OS
+### 1. MovieMood -- Movie Recommendation Web Application
+
+[View Repository](https://github.com/YathichaC/movie-mood)
+
+A team-based software development project focused on movie discovery and
+mood-based recommendations.
+
+**My Role:** Backend Developer
+
+**Key Contributions:** - Developed REST APIs for movie, genre, and mood
+management. - Implemented mood-based movie recommendation logic using
+genre mapping and recommendation scoring. - Integrated TMDB API to
+retrieve movie information, posters, and backdrops. - Managed database
+operations using Spring Data JPA and PostgreSQL. - Implemented playlist
+cover image uploads using Supabase Storage.
+
+**Technologies:** Java, Spring Boot, Spring Data JPA, PostgreSQL, TMDB
+API, Flyway, Supabase Storage
+
+### 2. Clipboard Manager OS -- Desktop Clipboard Management Application
+
 [View Repository](https://github.com/chidchanok23/Clipboard-Manager-OS)
 
-An individual academic project that combines clipboard management with operating-system concepts.
+An individual project that combines desktop application development with
+Operating Systems concepts.
 
-- Clipboard history management
-- FCFS and Priority Scheduling simulations
-- Process states and process queues
-- Worker threads and synchronization
-- Waiting time and turnaround time calculations
+**Key Features:** - Clipboard history management - FCFS and Priority
+Scheduling simulations - Process states and process queues -
+Multithreading and synchronization - Waiting time and turnaround time
+calculations
 
 **Technologies:** Python, Tkinter, Pyperclip, Threading
 
-### Ninja Frog — 2D Game
-[View Repository](https://github.com/chidchanok23/Project2D)
+### 3. TimeMatch -- Group Scheduling Web Application
 
-A team-based 2D game project developed for a Computer Game Development course.
+[View Repository](https://github.com/YathichaC/TimeMatch)
 
-**Technology:** Godot, GDScript
+A team-based web application developed to support group scheduling and
+appointment management.
 
-### Coffee Menu Service
-[View Repository](https://github.com/chidchanok23/Lab05_Spring_Been_Scope)
+**My Role:** Frontend Developer
 
-A REST API for managing a coffee menu, including listing, searching, adding, updating, and deleting items.
+**Key Contributions:** - Developed and improved user interface
+components across multiple pages. - Implemented an email confirmation
+page within the user registration flow. - Added time validation to
+prevent past-time selections and appointments that had already
+started. - Collaborated with team members using Git branches and Pull
+Requests.
 
-**Technologies:** Java, Spring Boot, Maven
+**Technologies:** HTML, JavaScript, Tailwind CSS, Supabase, GitHub
 
 ## Currently Learning
 
-- Software Engineering and Application Design
-- Backend Development
-- Data Structures and Algorithms
-- Database Fundamentals
-- Collaborative Development with Git and GitHub
+-   Software Engineering and Application Design
+-   Backend Development and REST API Design
+-   Data Structures and Algorithms
+-   Database Management Systems
+-   Collaborative Software Development with Git and GitHub
 
 ## Connect
 
